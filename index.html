@@ -1,0 +1,2138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sugam Rauniyar — Aspiring Software Engineer | Frontend Developer</title>
+  <meta
+    name="description"
+    content="Personal developer profile card for Sugam Rauniyar, Aspiring Software Engineer and Frontend Developer focused on React.js, JavaScript, and HTML &amp; CSS."
+  >
+  <!-- Declare support for both color schemes before rendering -->
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Inline FOUC-prevention script: applies any stored theme override before first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('avefold-color-scheme');
+        if (saved === 'light' || saved === 'dark') {
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          if (meta) meta.setAttribute('content', saved);
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {
+        // Ignore storage errors (e.g. restricted browsing contexts); fall back to OS preference
+      }
+    })();
+  </script>
+
+  <!-- Progressive webfont enhancement with crisp system fallbacks for offline use -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap"
+  >
+
+  <style>
+    /* ======================================================================
+       Design System — Cosmic Anti-Gravity Glass & Daylight Aurora Edition
+       Strict 4px/8px spacing, Manrope + Inter typography, light-dark() tokens
+       with prefers-color-scheme and data-theme fallbacks.
+       ====================================================================== */
+    :root {
+      color-scheme: light dark;
+
+      /* Typography — Two complementary sans-serifs only (Manrope + Inter) */
+      --font-display: 'Manrope', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+      /* Explicit modular typographic scale (full-canvas widescreen proportions) */
+      --text-eyebrow: 0.71875rem;                                /* 11.5px */
+      --text-xs: 0.8125rem;                                      /* 13px */
+      --text-sm: 0.90625rem;                                     /* 14.5px */
+      --text-base: 1.0625rem;                                    /* 17px */
+      --text-bio: clamp(0.9375rem, 0.88rem + 0.28vw, 1.0625rem); /* 15–17px */
+      --text-role: clamp(0.875rem, 0.82rem + 0.32vw, 1.0625rem); /* 14–17px */
+      --text-name: clamp(1.5rem, 1.05rem + 2vw, 2.5rem);         /* 24–40px */
+
+      /* 4px / 8px spacing scale */
+      --space-1: 0.25rem;   /*  4px */
+      --space-2: 0.5rem;    /*  8px */
+      --space-3: 0.75rem;   /* 12px */
+      --space-4: 1rem;      /* 16px */
+      --space-5: 1.25rem;   /* 20px */
+      --space-6: 1.5rem;    /* 24px */
+      --space-8: 2rem;      /* 32px */
+
+      /* Consistent border radii */
+      --radius-card: 1.25rem;    /* 20px */
+      --radius-surface: 0.75rem; /* 12px */
+      --radius-control: 0.5rem;  /*  8px */
+      --radius-pill: 9999px;
+
+      /* Light mode palette — luminous daylight aurora glass on crisp porcelain */
+      --bg-canvas-light: #eaeef7;
+      --bg-nebula-1-light: rgba(14, 165, 233, 0.24);
+      --bg-nebula-2-light: rgba(99, 102, 241, 0.22);
+      --bg-nebula-3-light: rgba(168, 85, 247, 0.16);
+      --surface-card-light: rgba(255, 255, 255, 0.84);
+      --surface-inset-light: rgba(244, 247, 253, 0.90);
+      --surface-hover-light: rgba(255, 255, 255, 0.98);
+      --surface-icon-light: #edf4ff;
+      --border-subtle-light: rgba(67, 56, 202, 0.14);
+      --border-hairline-light: rgba(67, 56, 202, 0.10);
+      --border-control-light: #64748b;
+      --border-strong-light: #334155;
+      --edge-highlight-light: rgba(255, 255, 255, 0.96);
+      --text-primary-light: #0f172a;
+      --text-role-light: #0369a1;
+      --text-secondary-light: #334155;
+      --text-muted-light: #475569;
+      --accent-light: #2563eb;
+      --accent-fg-light: #1e40af;
+      --accent-cyan-light: #0284c7;
+      --accent-violet-light: #6d28d9;
+      --accent-bg-light: #e8f0fe;
+      --accent-border-light: rgba(59, 130, 246, 0.36);
+      --dot-glow-light: 0 0 9px rgba(37, 99, 235, 0.55);
+      --orbit-line-light: rgba(79, 70, 229, 0.38);
+      --orbit-ring-grad-light: linear-gradient(135deg, #0ea5e9, #4f46e5, #9333ea);
+      --orbit-shadow-light:
+        0 0 18px -4px rgba(14, 165, 233, 0.42),
+        0 10px 26px -10px rgba(79, 70, 229, 0.45);
+      --btn-primary-bg-light: #2546b8;
+      --btn-primary-hover-light: #1e3a9a;
+      --btn-primary-text-light: #ffffff;
+      --btn-copied-bg-light: #0e7490;
+      --btn-copied-text-light: #ffffff;
+      --error-text-light: #b91c1c;
+      --focus-ring-light: #2563eb;
+      --thumb-bg-light: #ffffff;
+      --shadow-card-light:
+        0 1px 0 var(--edge-highlight-light) inset,
+        0 26px 56px -22px rgba(30, 41, 59, 0.22),
+        0 8px 22px -10px rgba(79, 70, 229, 0.14);
+      --shadow-thumb-light: 0 2px 5px rgba(15, 23, 42, 0.16);
+
+      /* Dark mode palette — cosmic void #060810 + frosted glass #0b0f19 */
+      --bg-canvas-dark: #060810;
+      --bg-nebula-1-dark: rgba(34, 211, 238, 0.13);
+      --bg-nebula-2-dark: rgba(99, 102, 241, 0.19);
+      --bg-nebula-3-dark: rgba(139, 92, 246, 0.14);
+      --surface-card-dark: rgba(11, 15, 25, 0.78);
+      --surface-inset-dark: rgba(17, 23, 38, 0.72);
+      --surface-hover-dark: rgba(23, 32, 52, 0.86);
+      --surface-icon-dark: rgba(24, 33, 54, 0.92);
+      --border-subtle-dark: rgba(148, 179, 255, 0.16);
+      --border-hairline-dark: rgba(148, 179, 255, 0.10);
+      --border-control-dark: #637089;
+      --border-strong-dark: #8c9bb8;
+      --edge-highlight-dark: rgba(255, 255, 255, 0.09);
+      --text-primary-dark: #f4f6fb;
+      --text-role-dark: #67e8f9;
+      --text-secondary-dark: #b8c2d6;
+      --text-muted-dark: #94a1ba;
+      --accent-dark: #38bdf8;
+      --accent-fg-dark: #7dd3fc;
+      --accent-cyan-dark: #22d3ee;
+      --accent-violet-dark: #a78bfa;
+      --accent-bg-dark: rgba(17, 33, 56, 0.84);
+      --accent-border-dark: rgba(96, 165, 250, 0.36);
+      --dot-glow-dark: 0 0 10px rgba(96, 165, 250, 0.85);
+      --orbit-line-dark: rgba(103, 232, 249, 0.42);
+      --orbit-ring-grad-dark: linear-gradient(135deg, #22d3ee, #6366f1, #a855f7);
+      --orbit-shadow-dark:
+        0 0 22px -2px rgba(34, 211, 238, 0.36),
+        0 0 34px -6px rgba(139, 92, 246, 0.34);
+      --btn-primary-bg-dark: #f1f5f9;
+      --btn-primary-hover-dark: #e2e8f0;
+      --btn-primary-text-dark: #060810;
+      --btn-copied-bg-dark: #38bdf8;
+      --btn-copied-text-dark: #041821;
+      --error-text-dark: #fda4af;
+      --focus-ring-dark: #38bdf8;
+      --thumb-bg-dark: rgba(51, 65, 95, 0.92);
+      --shadow-card-dark:
+        0 1px 0 var(--edge-highlight-dark) inset,
+        0 30px 64px -22px rgba(0, 0, 0, 0.84),
+        0 0 44px -18px rgba(56, 189, 248, 0.18);
+      --shadow-thumb-dark: 0 1px 4px rgba(0, 0, 0, 0.55);
+
+      /* Active semantic tokens (default to light) */
+      --bg-canvas: var(--bg-canvas-light);
+      --bg-nebula-1: var(--bg-nebula-1-light);
+      --bg-nebula-2: var(--bg-nebula-2-light);
+      --bg-nebula-3: var(--bg-nebula-3-light);
+      --surface-card: var(--surface-card-light);
+      --surface-inset: var(--surface-inset-light);
+      --surface-hover: var(--surface-hover-light);
+      --surface-icon: var(--surface-icon-light);
+      --border-subtle: var(--border-subtle-light);
+      --border-hairline: var(--border-hairline-light);
+      --border-control: var(--border-control-light);
+      --border-strong: var(--border-strong-light);
+      --edge-highlight: var(--edge-highlight-light);
+      --text-primary: var(--text-primary-light);
+      --text-role: var(--text-role-light);
+      --text-secondary: var(--text-secondary-light);
+      --text-muted: var(--text-muted-light);
+      --accent: var(--accent-light);
+      --accent-fg: var(--accent-fg-light);
+      --accent-cyan: var(--accent-cyan-light);
+      --accent-violet: var(--accent-violet-light);
+      --accent-bg: var(--accent-bg-light);
+      --accent-border: var(--accent-border-light);
+      --dot-glow: var(--dot-glow-light);
+      --orbit-line: var(--orbit-line-light);
+      --orbit-ring-grad: var(--orbit-ring-grad-light);
+      --orbit-shadow: var(--orbit-shadow-light);
+      --btn-primary-bg: var(--btn-primary-bg-light);
+      --btn-primary-hover: var(--btn-primary-hover-light);
+      --btn-primary-text: var(--btn-primary-text-light);
+      --btn-copied-bg: var(--btn-copied-bg-light);
+      --btn-copied-text: var(--btn-copied-text-light);
+      --error-text: var(--error-text-light);
+      --focus-ring: var(--focus-ring-light);
+      --thumb-bg: var(--thumb-bg-light);
+      --shadow-card: var(--shadow-card-light);
+      --shadow-thumb: var(--shadow-thumb-light);
+
+      /* Motion curves */
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --transition-theme: 260ms var(--ease-out);
+      --transition-ui: 200ms var(--ease-out);
+
+      /* Scrollbar colors (not animated to avoid WebKit flicker) */
+      --scrollbar-track: var(--bg-canvas);
+      --scrollbar-thumb: var(--border-control);
+      scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) {
+      color-scheme: dark;
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="light"]) {
+      color-scheme: light;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg-canvas: var(--bg-canvas-dark);
+        --bg-nebula-1: var(--bg-nebula-1-dark);
+        --bg-nebula-2: var(--bg-nebula-2-dark);
+        --bg-nebula-3: var(--bg-nebula-3-dark);
+        --surface-card: var(--surface-card-dark);
+        --surface-inset: var(--surface-inset-dark);
+        --surface-hover: var(--surface-hover-dark);
+        --surface-icon: var(--surface-icon-dark);
+        --border-subtle: var(--border-subtle-dark);
+        --border-hairline: var(--border-hairline-dark);
+        --border-control: var(--border-control-dark);
+        --border-strong: var(--border-strong-dark);
+        --edge-highlight: var(--edge-highlight-dark);
+        --text-primary: var(--text-primary-dark);
+        --text-role: var(--text-role-dark);
+        --text-secondary: var(--text-secondary-dark);
+        --text-muted: var(--text-muted-dark);
+        --accent: var(--accent-dark);
+        --accent-fg: var(--accent-fg-dark);
+        --accent-cyan: var(--accent-cyan-dark);
+        --accent-violet: var(--accent-violet-dark);
+        --accent-bg: var(--accent-bg-dark);
+        --accent-border: var(--accent-border-dark);
+        --dot-glow: var(--dot-glow-dark);
+        --orbit-line: var(--orbit-line-dark);
+        --orbit-ring-grad: var(--orbit-ring-grad-dark);
+        --orbit-shadow: var(--orbit-shadow-dark);
+        --btn-primary-bg: var(--btn-primary-bg-dark);
+        --btn-primary-hover: var(--btn-primary-hover-dark);
+        --btn-primary-text: var(--btn-primary-text-dark);
+        --btn-copied-bg: var(--btn-copied-bg-dark);
+        --btn-copied-text: var(--btn-copied-text-dark);
+        --error-text: var(--error-text-dark);
+        --focus-ring: var(--focus-ring-dark);
+        --thumb-bg: var(--thumb-bg-dark);
+        --shadow-card: var(--shadow-card-dark);
+        --shadow-thumb: var(--shadow-thumb-dark);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg-canvas: var(--bg-canvas-dark);
+      --bg-nebula-1: var(--bg-nebula-1-dark);
+      --bg-nebula-2: var(--bg-nebula-2-dark);
+      --bg-nebula-3: var(--bg-nebula-3-dark);
+      --surface-card: var(--surface-card-dark);
+      --surface-inset: var(--surface-inset-dark);
+      --surface-hover: var(--surface-hover-dark);
+      --surface-icon: var(--surface-icon-dark);
+      --border-subtle: var(--border-subtle-dark);
+      --border-hairline: var(--border-hairline-dark);
+      --border-control: var(--border-control-dark);
+      --border-strong: var(--border-strong-dark);
+      --edge-highlight: var(--edge-highlight-dark);
+      --text-primary: var(--text-primary-dark);
+      --text-role: var(--text-role-dark);
+      --text-secondary: var(--text-secondary-dark);
+      --text-muted: var(--text-muted-dark);
+      --accent: var(--accent-dark);
+      --accent-fg: var(--accent-fg-dark);
+      --accent-cyan: var(--accent-cyan-dark);
+      --accent-violet: var(--accent-violet-dark);
+      --accent-bg: var(--accent-bg-dark);
+      --accent-border: var(--accent-border-dark);
+      --dot-glow: var(--dot-glow-dark);
+      --orbit-line: var(--orbit-line-dark);
+      --orbit-ring-grad: var(--orbit-ring-grad-dark);
+      --orbit-shadow: var(--orbit-shadow-dark);
+      --btn-primary-bg: var(--btn-primary-bg-dark);
+      --btn-primary-hover: var(--btn-primary-hover-dark);
+      --btn-primary-text: var(--btn-primary-text-dark);
+      --btn-copied-bg: var(--btn-copied-bg-dark);
+      --btn-copied-text: var(--btn-copied-text-dark);
+      --error-text: var(--error-text-dark);
+      --focus-ring: var(--focus-ring-dark);
+      --thumb-bg: var(--thumb-bg-dark);
+      --shadow-card: var(--shadow-card-dark);
+      --shadow-thumb: var(--shadow-thumb-dark);
+    }
+
+    :root[data-theme="light"] {
+      color-scheme: light;
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg-canvas: light-dark(var(--bg-canvas-light), var(--bg-canvas-dark));
+        --bg-nebula-1: light-dark(var(--bg-nebula-1-light), var(--bg-nebula-1-dark));
+        --bg-nebula-2: light-dark(var(--bg-nebula-2-light), var(--bg-nebula-2-dark));
+        --bg-nebula-3: light-dark(var(--bg-nebula-3-light), var(--bg-nebula-3-dark));
+        --surface-card: light-dark(var(--surface-card-light), var(--surface-card-dark));
+        --surface-inset: light-dark(var(--surface-inset-light), var(--surface-inset-dark));
+        --surface-hover: light-dark(var(--surface-hover-light), var(--surface-hover-dark));
+        --surface-icon: light-dark(var(--surface-icon-light), var(--surface-icon-dark));
+        --border-subtle: light-dark(var(--border-subtle-light), var(--border-subtle-dark));
+        --border-hairline: light-dark(var(--border-hairline-light), var(--border-hairline-dark));
+        --border-control: light-dark(var(--border-control-light), var(--border-control-dark));
+        --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+        --edge-highlight: light-dark(var(--edge-highlight-light), var(--edge-highlight-dark));
+        --text-primary: light-dark(var(--text-primary-light), var(--text-primary-dark));
+        --text-role: light-dark(var(--text-role-light), var(--text-role-dark));
+        --text-secondary: light-dark(var(--text-secondary-light), var(--text-secondary-dark));
+        --text-muted: light-dark(var(--text-muted-light), var(--text-muted-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+        --accent-fg: light-dark(var(--accent-fg-light), var(--accent-fg-dark));
+        --accent-cyan: light-dark(var(--accent-cyan-light), var(--accent-cyan-dark));
+        --accent-violet: light-dark(var(--accent-violet-light), var(--accent-violet-dark));
+        --accent-bg: light-dark(var(--accent-bg-light), var(--accent-bg-dark));
+        --accent-border: light-dark(var(--accent-border-light), var(--accent-border-dark));
+        --btn-primary-bg: light-dark(var(--btn-primary-bg-light), var(--btn-primary-bg-dark));
+        --btn-primary-hover: light-dark(var(--btn-primary-hover-light), var(--btn-primary-hover-dark));
+        --btn-primary-text: light-dark(var(--btn-primary-text-light), var(--btn-primary-text-dark));
+        --btn-copied-bg: light-dark(var(--btn-copied-bg-light), var(--btn-copied-bg-dark));
+        --btn-copied-text: light-dark(var(--btn-copied-text-light), var(--btn-copied-text-dark));
+        --error-text: light-dark(var(--error-text-light), var(--error-text-dark));
+        --focus-ring: light-dark(var(--focus-ring-light), var(--focus-ring-dark));
+        --thumb-bg: light-dark(var(--thumb-bg-light), var(--thumb-bg-dark));
+      }
+    }
+
+    /* ======================================================================
+       Reset & Smooth Nebula / Aurora Background (Dot-grid free)
+       ====================================================================== */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      overflow-x: clip;
+    }
+
+    body {
+      position: relative;
+      margin: 0;
+      min-block-size: 100vh;
+      min-block-size: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: clamp(var(--space-4), 3vw, var(--space-8)) clamp(var(--space-3), 3vw, var(--space-8));
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      line-height: 1.55;
+      color: var(--text-primary);
+      background-color: var(--bg-canvas);
+      background-image:
+        radial-gradient(ellipse 52% 44% at 18% 18%, var(--bg-nebula-2), transparent 72%),
+        radial-gradient(ellipse 48% 42% at 84% 24%, var(--bg-nebula-1), transparent 70%),
+        radial-gradient(ellipse 58% 46% at 72% 86%, var(--bg-nebula-3), transparent 72%);
+      background-size: 100% 100%, 100% 100%, 100% 100%;
+      background-position: center, center, center;
+      background-attachment: fixed;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      transition:
+        background-color var(--transition-theme),
+        color var(--transition-theme);
+    }
+
+    /* Subtle starfield micro-dust layer (visible in dark cosmic mode) */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0;
+      background-image:
+        radial-gradient(1.5px 1.5px at 12% 22%, rgba(226, 232, 240, 0.72), transparent 60%),
+        radial-gradient(1px 1px at 28% 14%, rgba(103, 232, 249, 0.65), transparent 60%),
+        radial-gradient(1.5px 1.5px at 78% 16%, rgba(167, 139, 250, 0.70), transparent 60%),
+        radial-gradient(1px 1px at 88% 36%, rgba(226, 232, 240, 0.60), transparent 60%),
+        radial-gradient(1.5px 1.5px at 16% 74%, rgba(103, 232, 249, 0.55), transparent 60%),
+        radial-gradient(1px 1px at 34% 86%, rgba(226, 232, 240, 0.48), transparent 60%),
+        radial-gradient(1.5px 1.5px at 82% 82%, rgba(167, 139, 250, 0.62), transparent 60%),
+        radial-gradient(1px 1px at 66% 12%, rgba(226, 232, 240, 0.50), transparent 60%),
+        radial-gradient(1px 1px at 92% 64%, rgba(103, 232, 249, 0.55), transparent 60%),
+        radial-gradient(1px 1px at 7% 50%, rgba(167, 139, 250, 0.50), transparent 60%);
+      transition: opacity 400ms var(--ease-out);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])):not([data-theme="light"]) body::before {
+        opacity: 0.92;
+      }
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) body::before,
+    :root[data-theme="dark"] body::before {
+      opacity: 0.92;
+    }
+
+    .page-shell {
+      position: relative;
+      z-index: 1;
+      inline-size: 100%;
+      max-inline-size: min(94vw, 68rem);
+      margin-inline: auto;
+    }
+
+    /* Subtle floating glass micro-orbs beside card on wide viewports */
+    .ambient-orb {
+      display: none;
+      position: fixed;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+      border: 1px solid var(--border-subtle);
+      background: radial-gradient(circle at 30% 30%, var(--bg-nebula-1), transparent 72%);
+      opacity: 0.72;
+    }
+
+    @media (min-width: 820px) {
+      .ambient-orb {
+        display: block;
+      }
+
+      .ambient-orb--one {
+        inline-size: 1.25rem;
+        block-size: 1.25rem;
+        inset-block-start: 10%;
+        inset-inline-start: 3%;
+      }
+
+      .ambient-orb--two {
+        inline-size: 0.75rem;
+        block-size: 0.75rem;
+        inset-block-end: 12%;
+        inset-inline-end: 4%;
+        background: radial-gradient(circle at 35% 35%, var(--bg-nebula-3), transparent 72%);
+      }
+    }
+
+    ::selection {
+      background-color: var(--btn-primary-bg);
+      color: var(--btn-primary-text);
+    }
+
+    :where(a:any-link, button):focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    /* ======================================================================
+       Floating Glassmorphic Profile Card Container
+       ====================================================================== */
+    .profile-card {
+      position: relative;
+      background-color: var(--surface-card);
+      -webkit-backdrop-filter: blur(18px) saturate(135%);
+      backdrop-filter: blur(18px) saturate(135%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      overflow: clip;
+      transition:
+        background-color var(--transition-theme),
+        border-color var(--transition-theme),
+        box-shadow var(--transition-theme);
+    }
+
+    /* Luminous thin top edge-lighting */
+    .profile-card::before {
+      content: "";
+      position: absolute;
+      inset-block-start: 0;
+      inset-inline: 12%;
+      block-size: 1px;
+      pointer-events: none;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        color-mix(in oklab, var(--accent-cyan) 44%, transparent),
+        color-mix(in oklab, var(--accent-violet) 40%, transparent),
+        transparent
+      );
+      opacity: 0.8;
+    }
+
+    .card-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-3);
+      padding: clamp(var(--space-3), 2vw, 1.25rem) clamp(var(--space-4), 4vw, 3rem);
+      border-block-end: 1px solid var(--border-hairline);
+      transition: border-color var(--transition-theme);
+    }
+
+    .topbar-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--space-2) var(--space-4);
+      min-inline-size: 0;
+    }
+
+    .availability-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      min-inline-size: 0;
+      padding: 0.375rem var(--space-3);
+      border-radius: var(--radius-pill);
+      background-color: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+      color: var(--accent-fg);
+      font-family: var(--font-body);
+      font-size: var(--text-eyebrow);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      line-height: 1;
+      transition:
+        background-color var(--transition-theme),
+        border-color var(--transition-theme),
+        color var(--transition-theme);
+    }
+
+    .status-dot {
+      flex: none;
+      inline-size: 0.375rem;
+      block-size: 0.375rem;
+      border-radius: 50%;
+      background-color: var(--accent);
+      box-shadow: var(--dot-glow);
+    }
+
+    .availability-text {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .location-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.375rem;
+      min-inline-size: 0;
+      font-family: var(--font-body);
+      font-size: var(--text-xs);
+      font-weight: 500;
+      color: var(--text-muted);
+      line-height: 1.2;
+      white-space: nowrap;
+      transition: color var(--transition-theme);
+    }
+
+    .location-icon {
+      flex: none;
+      inline-size: 0.875rem;
+      block-size: 0.875rem;
+      color: var(--text-muted);
+      opacity: 0.9;
+      transition: color var(--transition-theme);
+    }
+
+    /* Sun / Moon theme toggle switch */
+    .theme-toggle {
+      position: relative;
+      flex: none;
+      display: inline-grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      justify-items: center;
+      inline-size: 3.75rem;
+      min-inline-size: 3.75rem;
+      block-size: 2rem;
+      min-block-size: 2rem;
+      padding: 0.1875rem;
+      border: 1px solid var(--border-control);
+      border-radius: var(--radius-pill);
+      background-color: var(--surface-inset);
+      color: var(--text-muted);
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      transition:
+        background-color var(--transition-theme),
+        border-color var(--transition-theme),
+        color var(--transition-theme);
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--border-strong);
+      background-color: var(--surface-hover);
+    }
+
+    .theme-thumb {
+      position: absolute;
+      inset-block-start: 0.1875rem;
+      inset-inline-start: 0.1875rem;
+      inline-size: calc(50% - 0.1875rem);
+      block-size: calc(100% - 0.375rem);
+      border-radius: var(--radius-pill);
+      background-color: var(--thumb-bg);
+      box-shadow: var(--shadow-thumb);
+      pointer-events: none;
+      transform: translateX(0);
+      transition:
+        transform 220ms var(--ease-out),
+        background-color var(--transition-theme),
+        box-shadow var(--transition-theme);
+    }
+
+    .theme-icon {
+      position: relative;
+      z-index: 1;
+      inline-size: 0.9375rem;
+      block-size: 0.9375rem;
+      transition: color var(--transition-ui), opacity var(--transition-ui);
+    }
+
+    .theme-icon--sun {
+      color: var(--text-primary);
+      opacity: 1;
+    }
+
+    .theme-icon--moon {
+      color: var(--text-muted);
+      opacity: 0.72;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])):not([data-theme="light"]) .theme-thumb {
+        transform: translateX(100%);
+      }
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])):not([data-theme="light"]) .theme-icon--sun {
+        color: var(--text-muted);
+        opacity: 0.72;
+      }
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])):not([data-theme="light"]) .theme-icon--moon {
+        color: var(--text-primary);
+        opacity: 1;
+      }
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-thumb,
+    :root[data-theme="dark"] .theme-thumb {
+      transform: translateX(100%);
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-icon--sun,
+    :root[data-theme="dark"] .theme-icon--sun {
+      color: var(--text-muted);
+      opacity: 0.72;
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-icon--moon,
+    :root[data-theme="dark"] .theme-icon--moon {
+      color: var(--text-primary);
+      opacity: 1;
+    }
+
+    .card-body {
+      padding: clamp(var(--space-5), 4vw, 3rem) clamp(var(--space-4), 4vw, 3rem) clamp(var(--space-5), 3.5vw, 2.5rem);
+      display: grid;
+      gap: clamp(var(--space-5), 3.2vw, 2.5rem);
+    }
+
+    /* ======================================================================
+       Hero Profile Identity & Glowing Orbital Avatar Ring
+       ====================================================================== */
+    .identity {
+      display: grid;
+      gap: clamp(var(--space-3), 2vw, var(--space-5));
+    }
+
+    .identity-row {
+      display: flex;
+      align-items: center;
+      gap: clamp(var(--space-4), 2.5vw, 1.75rem);
+    }
+
+    .avatar-orbit {
+      position: relative;
+      flex: none;
+      display: grid;
+      place-items: center;
+      padding: 3px;
+      border-radius: 50%;
+      background: var(--orbit-ring-grad);
+      box-shadow: var(--orbit-shadow);
+      transition: box-shadow var(--transition-theme);
+    }
+
+    .avatar-orbit::before {
+      content: "";
+      position: absolute;
+      inset-inline: -16px;
+      inset-block: 22px;
+      border-radius: 50%;
+      border: 1px solid var(--orbit-line);
+      transform: rotate(-18deg);
+      pointer-events: none;
+    }
+
+    .avatar-orbit::after {
+      content: "";
+      position: absolute;
+      inset-block-start: 4px;
+      inset-inline-end: -2px;
+      inline-size: 7px;
+      block-size: 7px;
+      border-radius: 50%;
+      background-color: var(--accent-cyan);
+      box-shadow: 0 0 10px var(--accent-cyan);
+      pointer-events: none;
+    }
+
+    .monogram {
+      position: relative;
+      z-index: 1;
+      display: block;
+      inline-size: clamp(3.5rem, 6vw, 5.75rem);
+      block-size: clamp(3.5rem, 6vw, 5.75rem);
+      border-radius: 50%;
+      background-color: var(--bg-canvas);
+      border: 2.5px solid var(--bg-canvas);
+      object-fit: cover;
+      object-position: center;
+      user-select: none;
+    }
+
+    .identity-heading {
+      min-inline-size: 0;
+    }
+
+    .profile-name {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: var(--text-name);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      color: var(--text-primary);
+      transition: color var(--transition-theme);
+    }
+
+    .profile-role {
+      margin: var(--space-1) 0 0;
+      font-family: var(--font-body);
+      font-size: var(--text-role);
+      font-weight: 500;
+      letter-spacing: -0.005em;
+      line-height: 1.45;
+      color: var(--text-role);
+      transition: color var(--transition-theme);
+    }
+
+    .role-separator {
+      opacity: 0.45;
+      margin-inline: var(--space-2);
+      font-weight: 400;
+    }
+
+    .profile-bio {
+      margin: 0;
+      max-inline-size: 62ch;
+      font-family: var(--font-body);
+      font-size: var(--text-bio);
+      font-weight: 400;
+      line-height: 1.65;
+      letter-spacing: -0.005em;
+      color: var(--text-secondary);
+      transition: color var(--transition-theme);
+    }
+
+    /* ======================================================================
+       Section Headings
+       ====================================================================== */
+    .card-section {
+      display: grid;
+      gap: var(--space-3);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+    }
+
+    .section-title {
+      margin: 0;
+      flex: none;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      font-family: var(--font-body);
+      font-size: var(--text-eyebrow);
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      line-height: 1;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      transition: color var(--transition-theme);
+    }
+
+    .section-title::before {
+      content: "";
+      inline-size: 5px;
+      block-size: 5px;
+      border-radius: 50%;
+      background-color: var(--accent-cyan);
+      opacity: 0.85;
+    }
+
+    .section-rule {
+      flex: 1;
+      block-size: 1px;
+      background-color: var(--border-hairline);
+      transition: background-color var(--transition-theme);
+    }
+
+    /* ======================================================================
+       Technical Toolkit — Floating Translucent Glass Skill Cards
+       ====================================================================== */
+    .toolkit-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: stretch;
+      gap: clamp(var(--space-3), 1.8vw, 1.25rem);
+    }
+
+    .skill-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: clamp(var(--space-4), 2.5vw, 1.75rem);
+      block-size: 100%;
+      padding: clamp(var(--space-4), 2vw, 1.5rem);
+      border-radius: var(--radius-surface);
+      border: 1px solid var(--border-subtle);
+      background-color: var(--surface-inset);
+      box-shadow: 0 1px 0 var(--edge-highlight) inset;
+      transition:
+        transform var(--transition-ui),
+        background-color var(--transition-ui),
+        border-color var(--transition-ui),
+        box-shadow var(--transition-ui);
+    }
+
+    .skill-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-border);
+      background-color: var(--surface-hover);
+      box-shadow:
+        0 1px 0 var(--edge-highlight) inset,
+        0 10px 24px -12px rgba(15, 23, 42, 0.25),
+        0 0 18px -10px var(--accent-cyan);
+    }
+
+    .skill-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--space-2);
+    }
+
+    .skill-icon-box {
+      display: grid;
+      place-items: center;
+      flex: none;
+      inline-size: clamp(2.125rem, 3vw, 2.75rem);
+      block-size: clamp(2.125rem, 3vw, 2.75rem);
+      border-radius: var(--radius-control);
+      background-color: var(--surface-icon);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-role);
+      transition:
+        background-color var(--transition-ui),
+        border-color var(--transition-ui),
+        color var(--transition-ui);
+    }
+
+    .skill-card:hover .skill-icon-box {
+      border-color: var(--accent-border);
+      background-color: var(--accent-bg);
+      color: var(--accent-fg);
+    }
+
+    .skill-icon {
+      inline-size: clamp(1.0625rem, 1.5vw, 1.375rem);
+      block-size: clamp(1.0625rem, 1.5vw, 1.375rem);
+    }
+
+    .skill-index {
+      font-family: var(--font-body);
+      font-size: var(--text-eyebrow);
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      line-height: 1;
+      padding-block-start: var(--space-1);
+      transition: color var(--transition-theme);
+    }
+
+    .skill-meta {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+      min-inline-size: 0;
+    }
+
+    .skill-name {
+      font-family: var(--font-display);
+      font-size: var(--text-base);
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.25;
+      color: var(--text-primary);
+      transition: color var(--transition-theme);
+    }
+
+    .skill-caption {
+      font-family: var(--font-body);
+      font-size: var(--text-xs);
+      font-weight: 400;
+      line-height: 1.35;
+      color: var(--text-muted);
+      transition: color var(--transition-theme);
+    }
+
+    /* ======================================================================
+       Contact Section & Social Links
+       ====================================================================== */
+    .card-section--contact {
+      gap: var(--space-2);
+    }
+
+    .card-section--contact .section-header {
+      margin-block-end: var(--space-1);
+    }
+
+    .contact-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      padding: clamp(0.5rem, 1vw, 0.75rem) clamp(0.5rem, 1vw, 0.75rem) clamp(0.5rem, 1vw, 0.75rem) clamp(0.875rem, 1.8vw, 1.25rem);
+      border-radius: var(--radius-surface);
+      border: 1px solid var(--border-subtle);
+      background-color: var(--surface-inset);
+      box-shadow: 0 1px 0 var(--edge-highlight) inset;
+      transition:
+        background-color var(--transition-theme),
+        border-color var(--transition-theme);
+    }
+
+    .email-group {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      min-inline-size: 0;
+    }
+
+    .email-icon {
+      flex: none;
+      inline-size: 1rem;
+      block-size: 1rem;
+      color: var(--text-muted);
+      transition: color var(--transition-theme);
+    }
+
+    .email-link {
+      min-inline-size: 0;
+      font-family: var(--font-body);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      letter-spacing: -0.005em;
+      color: var(--text-primary);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+      border-radius: var(--space-1);
+      transition: color var(--transition-ui);
+    }
+
+    .email-link:hover {
+      color: var(--text-role);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .copy-btn {
+      flex: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-inline-size: 8.25rem;
+      min-block-size: 2.75rem;
+      padding: var(--space-2) 1.25rem;
+      border: 1px solid transparent;
+      border-radius: var(--radius-control);
+      background-color: var(--btn-primary-bg);
+      color: var(--btn-primary-text);
+      font-family: var(--font-body);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      letter-spacing: -0.005em;
+      line-height: 1;
+      cursor: pointer;
+      white-space: nowrap;
+      -webkit-tap-highlight-color: transparent;
+      transition:
+        background-color var(--transition-ui),
+        border-color var(--transition-ui),
+        color var(--transition-ui),
+        box-shadow var(--transition-ui),
+        transform 120ms var(--ease-out);
+    }
+
+    .copy-btn:hover {
+      background-color: var(--btn-primary-hover);
+    }
+
+    .copy-btn:active {
+      transform: translateY(1px);
+    }
+
+    .copy-btn[data-copied] {
+      background-color: var(--btn-copied-bg);
+      color: var(--btn-copied-text);
+      box-shadow: 0 0 18px -6px var(--accent-cyan);
+    }
+
+    .copy-btn[data-failed] {
+      background-color: var(--surface-icon);
+      border-color: var(--error-text);
+      color: var(--error-text);
+    }
+
+    .copy-icon {
+      flex: none;
+      inline-size: 0.9375rem;
+      block-size: 0.9375rem;
+    }
+
+    .copy-icon--check {
+      display: none;
+    }
+
+    .copy-btn[data-copied] .copy-icon--default {
+      display: none;
+    }
+
+    .copy-btn[data-copied] .copy-icon--check {
+      display: block;
+    }
+
+    .copy-feedback {
+      min-block-size: 1.125rem;
+      margin: 0;
+      padding-inline-start: var(--space-1);
+      display: flex;
+      align-items: center;
+      font-size: var(--text-xs);
+      font-weight: 500;
+      line-height: 1.3;
+      color: var(--text-role);
+      opacity: 0;
+      transition: opacity 200ms var(--ease-out);
+    }
+
+    .copy-feedback.is-visible {
+      opacity: 1;
+    }
+
+    .copy-feedback.is-error {
+      color: var(--error-text);
+    }
+
+    .social-links {
+      margin: var(--space-1) 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-3);
+    }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-block-size: 2.75rem;
+      padding: var(--space-2) var(--space-3);
+      border-radius: var(--radius-control);
+      border: 1px solid var(--border-subtle);
+      background-color: var(--surface-inset);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      line-height: 1;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 1px 0 var(--edge-highlight) inset;
+      transition:
+        transform var(--transition-ui),
+        background-color var(--transition-ui),
+        border-color var(--transition-ui),
+        color var(--transition-ui),
+        box-shadow var(--transition-ui);
+    }
+
+    .social-link:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-border);
+      background-color: var(--surface-hover);
+      color: var(--text-role);
+      box-shadow:
+        0 1px 0 var(--edge-highlight) inset,
+        0 8px 18px -10px rgba(15, 23, 42, 0.22),
+        0 0 14px -8px var(--accent-cyan);
+    }
+
+    .social-icon {
+      flex: none;
+      inline-size: 1rem;
+      block-size: 1rem;
+      color: var(--text-role);
+    }
+
+    .social-arrow {
+      flex: none;
+      inline-size: 0.8125rem;
+      block-size: 0.8125rem;
+      color: var(--text-muted);
+      transition: transform var(--transition-ui), color var(--transition-ui);
+    }
+
+    .social-link:hover .social-arrow {
+      color: var(--text-role);
+      transform: translate(1px, -1px);
+    }
+
+    .card-footer {
+      padding: clamp(0.875rem, 1.6vw, 1.125rem) clamp(var(--space-4), 4vw, 3rem);
+      border-block-start: 1px solid var(--border-hairline);
+      text-align: center;
+      font-size: var(--text-xs);
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      color: var(--text-muted);
+      transition:
+        border-color var(--transition-theme),
+        color var(--transition-theme);
+    }
+
+    .card-footer p {
+      margin: 0;
+    }
+
+    /* ======================================================================
+       Motion — Opt-in only; respects prefers-reduced-motion
+       ====================================================================== */
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes card-enter {
+        from {
+          opacity: 0;
+          transform: translateY(12px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes content-rise {
+        from {
+          opacity: 0;
+          transform: translateY(6px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes subtle-pulse {
+        0%, 100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.45;
+        }
+      }
+
+      .profile-card {
+        animation: card-enter 480ms var(--ease-out) both;
+      }
+
+      .identity {
+        animation: content-rise 400ms var(--ease-out) 60ms both;
+      }
+
+      .card-section--toolkit {
+        animation: content-rise 400ms var(--ease-out) 110ms both;
+      }
+
+      .card-section--contact {
+        animation: content-rise 400ms var(--ease-out) 160ms both;
+      }
+
+      .status-dot {
+        animation: subtle-pulse 1.6s ease-in-out 2;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .skill-card:hover,
+      .social-link:hover {
+        transform: none;
+      }
+
+      .copy-btn:active {
+        transform: none;
+      }
+
+      .theme-thumb {
+        transition-property: background-color, box-shadow;
+      }
+    }
+
+    /* ======================================================================
+       Responsive Design (Desktop, Tablet, Mobile & 320px Small Mobile)
+       ====================================================================== */
+    @media (pointer: coarse) {
+      .theme-toggle {
+        inline-size: 4.5rem;
+        min-inline-size: 4.5rem;
+        min-block-size: 2.75rem;
+      }
+
+      .copy-btn {
+        min-block-size: 2.75rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .page-shell {
+        max-inline-size: 100%;
+      }
+
+      .monogram {
+        inline-size: 4rem;
+        block-size: 4rem;
+      }
+
+      .avatar-orbit::before {
+        inset-inline: -10px;
+        inset-block: 15px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .card-topbar {
+        align-items: flex-start;
+      }
+
+      .topbar-meta {
+        gap: var(--space-2);
+      }
+
+      .page-shell {
+        max-inline-size: 100%;
+      }
+
+      .card-body {
+        padding: var(--space-4) var(--space-4) var(--space-3);
+        gap: var(--space-4);
+      }
+
+      .identity {
+        gap: var(--space-3);
+      }
+
+      .toolkit-list {
+        grid-template-columns: 1fr;
+        gap: var(--space-2);
+      }
+
+      .skill-card {
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        gap: var(--space-3);
+        padding: var(--space-3);
+      }
+
+      .skill-top {
+        flex: none;
+      }
+
+      .skill-index {
+        display: none;
+      }
+
+      .skill-meta {
+        gap: 0.125rem;
+      }
+
+      .contact-panel {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-3);
+        padding: var(--space-3);
+      }
+
+      .email-group {
+        padding-inline: var(--space-1);
+      }
+
+      .copy-btn {
+        inline-size: 100%;
+      }
+
+      .social-links {
+        grid-template-columns: 1fr;
+        gap: var(--space-2);
+      }
+    }
+
+    @media (max-width: 420px) {
+      body {
+        padding: var(--space-4) var(--space-3);
+      }
+
+      .card-topbar,
+      .card-footer {
+        padding: var(--space-3) var(--space-4);
+      }
+
+      .availability-badge {
+        font-size: 0.625rem;
+        letter-spacing: 0.05em;
+        padding: 0.3125rem var(--space-2);
+      }
+
+      .identity-row {
+        gap: var(--space-3);
+      }
+
+      .monogram {
+        inline-size: 3rem;
+        block-size: 3rem;
+      }
+
+      .avatar-orbit::before {
+        inset-inline: -7px;
+        inset-block: 12px;
+      }
+
+      .role-line {
+        display: block;
+      }
+
+      .role-separator {
+        display: none;
+      }
+
+      .email-link {
+        font-size: 0.8125rem;
+      }
+    }
+
+    @media (max-width: 340px) {
+      body {
+        padding: var(--space-3) var(--space-2);
+      }
+
+      .card-topbar,
+      .card-body,
+      .card-footer {
+        padding-inline: var(--space-3);
+      }
+
+      .availability-badge {
+        font-size: 0.5625rem;
+        letter-spacing: 0.04em;
+        gap: 0.375rem;
+      }
+
+      .email-link {
+        font-size: 0.78125rem;
+      }
+    }
+
+    /* Subtle crisp elevation & gradient accents for light mode */
+    :root:not(:has(> head > meta[name="color-scheme"][content="dark"])):not([data-theme="dark"]) .profile-card::before {
+      block-size: 2.5px;
+      inset-inline: 0;
+      opacity: 0.92;
+      background: linear-gradient(
+        90deg,
+        transparent 2%,
+        #0ea5e9 26%,
+        #6366f1 54%,
+        #a855f7 78%,
+        transparent 98%
+      );
+    }
+
+    :root:not(:has(> head > meta[name="color-scheme"][content="dark"])):not([data-theme="dark"]) .skill-card {
+      box-shadow:
+        0 1px 0 #ffffff inset,
+        0 6px 18px -10px rgba(30, 41, 59, 0.12);
+    }
+
+    :root:not(:has(> head > meta[name="color-scheme"][content="dark"])):not([data-theme="dark"]) .skill-icon-box {
+      background: linear-gradient(135deg, #eff6ff 0%, #eef2ff 100%);
+      border-color: rgba(99, 102, 241, 0.26);
+    }
+
+    :root:not(:has(> head > meta[name="color-scheme"][content="dark"])):not([data-theme="dark"]) .contact-panel,
+    :root:not(:has(> head > meta[name="color-scheme"][content="dark"])):not([data-theme="dark"]) .social-link {
+      box-shadow:
+        0 1px 0 #ffffff inset,
+        0 6px 18px -10px rgba(30, 41, 59, 0.11);
+    }
+
+    :root:not(:has(> head > meta[name="color-scheme"][content="dark"])):not([data-theme="dark"]) .copy-btn:not([data-copied]):not([data-failed]) {
+      background: linear-gradient(135deg, #1d4ed8 0%, #4338ca 100%);
+      box-shadow: 0 8px 20px -8px rgba(67, 56, 202, 0.55);
+    }
+
+    :root:not(:has(> head > meta[name="color-scheme"][content="dark"])):not([data-theme="dark"]) .copy-btn:not([data-copied]):not([data-failed]):hover {
+      background: linear-gradient(135deg, #1e40af 0%, #3730a3 100%);
+      box-shadow: 0 10px 24px -8px rgba(55, 48, 163, 0.65);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])):not([data-theme="light"]) .profile-card::before {
+        block-size: 1px;
+        inset-inline: 12%;
+        opacity: 0.8;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          color-mix(in oklab, var(--accent-cyan) 44%, transparent),
+          color-mix(in oklab, var(--accent-violet) 40%, transparent),
+          transparent
+        );
+      }
+
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])):not([data-theme="light"]) .skill-card,
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])):not([data-theme="light"]) .contact-panel,
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])):not([data-theme="light"]) .social-link {
+        box-shadow: 0 1px 0 var(--edge-highlight) inset;
+      }
+
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])):not([data-theme="light"]) .skill-icon-box {
+        background: var(--surface-icon);
+        border-color: var(--border-subtle);
+      }
+
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])):not([data-theme="light"]) .copy-btn:not([data-copied]):not([data-failed]) {
+        background: var(--btn-primary-bg);
+        box-shadow: none;
+      }
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) .copy-btn:not([data-copied]):not([data-failed]),
+    :root[data-theme="dark"] .copy-btn:not([data-copied]):not([data-failed]) {
+      background: var(--btn-primary-bg);
+      box-shadow: none;
+    }
+
+    @media (forced-colors: active) {
+      body::before,
+      .ambient-orb,
+      .avatar-orbit::before,
+      .avatar-orbit::after,
+      .profile-card::before {
+        display: none;
+      }
+
+      .profile-card,
+      .skill-card,
+      .skill-icon-box,
+      .contact-panel,
+      .social-link,
+      .availability-badge,
+      .monogram,
+      .theme-toggle {
+        border: 1px solid CanvasText;
+      }
+
+      .copy-btn,
+      .theme-thumb {
+        border: 1px solid ButtonText;
+      }
+
+      :where(a:any-link, button):focus-visible {
+        outline: 2px solid Highlight;
+      }
+    }
+  </style>
+</head>
+<body>
+  <span class="ambient-orb ambient-orb--one" aria-hidden="true"></span>
+  <span class="ambient-orb ambient-orb--two" aria-hidden="true"></span>
+  <main class="page-shell">
+    <article class="profile-card" aria-labelledby="developer-name">
+      <!-- Top Bar: Availability Badge, Location & Light/Dark Theme Switch -->
+      <header class="card-topbar">
+        <div class="topbar-meta">
+          <span class="availability-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="availability-text">OPEN TO OPPORTUNITIES</span>
+          </span>
+
+          <span class="location-chip">
+            <svg
+              class="location-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Vellore, India</span>
+          </span>
+        </div>
+
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Dark mode"
+          aria-pressed="false"
+        >
+          <span class="theme-thumb" aria-hidden="true"></span>
+          <!-- Sun icon (Light mode) -->
+          <svg
+            class="theme-icon theme-icon--sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (Dark mode) -->
+          <svg
+            class="theme-icon theme-icon--moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </header>
+
+      <div class="card-body">
+        <!-- Profile Identity Section -->
+        <section class="identity" aria-label="Profile introduction">
+          <div class="identity-row">
+            <div class="avatar-orbit"><img class="monogram" src="data:image/jpeg;base64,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" alt="Sugam Rauniyar" width="64" height="64" decoding="async"></div>
+            <div class="identity-heading">
+              <h1 id="developer-name" class="profile-name">Sugam Rauniyar</h1>
+              <p class="profile-role">
+                <span class="role-line">Aspiring Software Engineer</span>
+                <span class="role-separator" aria-hidden="true">|</span>
+                <span class="role-line">Frontend Developer</span>
+              </p>
+            </div>
+          </div>
+
+          <p class="profile-bio">
+            Building thoughtful digital experiences through clean code, creative problem-solving and continuous learning.
+          </p>
+        </section>
+
+        <!-- Technical Toolkit Section -->
+        <section class="card-section card-section--toolkit" aria-labelledby="toolkit-heading">
+          <div class="section-header">
+            <h2 id="toolkit-heading" class="section-title">TECHNICAL TOOLKIT</h2>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+
+          <ul class="toolkit-list" role="list">
+            <li class="skill-card">
+              <div class="skill-top">
+                <span class="skill-icon-box" aria-hidden="true">
+                  <svg
+                    class="skill-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                  >
+                    <circle cx="12" cy="12" r="2.1" fill="currentColor" stroke="none"></circle>
+                    <ellipse cx="12" cy="12" rx="9.5" ry="3.9"></ellipse>
+                    <ellipse cx="12" cy="12" rx="9.5" ry="3.9" transform="rotate(60 12 12)"></ellipse>
+                    <ellipse cx="12" cy="12" rx="9.5" ry="3.9" transform="rotate(120 12 12)"></ellipse>
+                  </svg>
+                </span>
+                <span class="skill-index" aria-hidden="true">01</span>
+              </div>
+              <div class="skill-meta">
+                <span class="skill-name">React.js</span>
+                <span class="skill-caption">Component UI</span>
+              </div>
+            </li>
+
+            <li class="skill-card">
+              <div class="skill-top">
+                <span class="skill-icon-box" aria-hidden="true">
+                  <svg
+                    class="skill-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="3.5"></rect>
+                    <path d="M10.5 11.5v4.25a1.75 1.75 0 0 1-3.1 1.1"></path>
+                    <path d="M16.75 12.1c-.4-.45-.95-.65-1.6-.65-.95 0-1.6.48-1.6 1.2 0 .75.65 1.05 1.65 1.28 1.05.25 1.75.6 1.75 1.48 0 .92-.78 1.54-1.95 1.54-.82 0-1.5-.28-1.9-.8"></path>
+                  </svg>
+                </span>
+                <span class="skill-index" aria-hidden="true">02</span>
+              </div>
+              <div class="skill-meta">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-caption">Interactivity</span>
+              </div>
+            </li>
+
+            <li class="skill-card">
+              <div class="skill-top">
+                <span class="skill-icon-box" aria-hidden="true">
+                  <svg
+                    class="skill-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="8.5 7 3.5 12 8.5 17"></polyline>
+                    <polyline points="15.5 7 20.5 12 15.5 17"></polyline>
+                    <line x1="13.5" y1="5.5" x2="10.5" y2="18.5"></line>
+                  </svg>
+                </span>
+                <span class="skill-index" aria-hidden="true">03</span>
+              </div>
+              <div class="skill-meta">
+                <span class="skill-name">HTML &amp; CSS</span>
+                <span class="skill-caption">Markup &amp; Layout</span>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="card-section card-section--contact" aria-labelledby="contact-heading">
+          <div class="section-header">
+            <h2 id="contact-heading" class="section-title">CONTACT</h2>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+
+          <div class="contact-panel">
+            <div class="email-group">
+              <svg
+                class="email-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"></rect>
+                <polyline points="3 6.5 12 13 21 6.5"></polyline>
+              </svg>
+              <a
+                id="email-address"
+                class="email-link"
+                href="mailto:sugamrauniyar3362@gmail.com"
+              >sugamrauniyar3362@gmail.com</a>
+            </div>
+
+            <button
+              type="button"
+              id="copy-email-btn"
+              class="copy-btn"
+              command="--copy"
+              commandfor="email-address"
+            >
+              <!-- Copy icon -->
+              <svg
+                class="copy-icon copy-icon--default"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="9" y="9" width="12" height="12" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <!-- Checkmark icon shown after successful copy -->
+              <svg
+                class="copy-icon copy-icon--check"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span class="copy-label">Copy Email</span>
+            </button>
+          </div>
+
+          <!-- Dedicated status live region kept outside the button for reliable announcements -->
+          <p id="copy-feedback" class="copy-feedback" role="status"></p>
+
+          <!-- External Profile Links -->
+          <ul class="social-links" role="list" aria-label="External profiles">
+            <li>
+              <a
+                class="social-link"
+                href="https://www.sugamrauniyar.com.np"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="social-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="9.5"></circle>
+                  <line x1="2.5" y1="12" x2="21.5" y2="12"></line>
+                  <path d="M12 2.5a14.5 14.5 0 0 1 0 19a14.5 14.5 0 0 1 0-19"></path>
+                </svg>
+                <span>Portfolio</span>
+                <svg
+                  class="social-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="8 7 17 7 17 16"></polyline>
+                </svg>
+              </a>
+            </li>
+
+            <li>
+              <a
+                class="social-link"
+                href="https://github.com/Sugam-3362"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="social-icon"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.35 1.11 2.92.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.6.69.49A10.21 10.21 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"></path>
+                </svg>
+                <span>GitHub</span>
+                <svg
+                  class="social-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="8 7 17 7 17 16"></polyline>
+                </svg>
+              </a>
+            </li>
+
+            <li>
+              <a
+                class="social-link"
+                href="https://www.linkedin.com/in/sugam-rauniyar"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="social-icon"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 10.5H5.67V18h2.67v-7.5zM7 6.1a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM18.33 13.7c0-2.18-1.16-3.36-2.96-3.36a2.6 2.6 0 0 0-2.37 1.3h-.04V10.5h-2.55V18h2.66v-3.98c0-1.05.2-2.06 1.5-2.06 1.28 0 1.3 1.2 1.3 2.13V18h2.66v-4.3z"></path>
+                </svg>
+                <span>LinkedIn</span>
+                <svg
+                  class="social-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="8 7 17 7 17 16"></polyline>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Subtle Card Footer -->
+      <footer class="card-footer">
+        <p>Designed &amp; built with curiosity.</p>
+      </footer>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ====================================================================
+         1. Theme Toggle Management (System-aware with localStorage override)
+         ==================================================================== */
+      var STORAGE_KEY = 'avefold-color-scheme';
+      var themeMeta = document.querySelector('meta[name="color-scheme"]');
+      var themeToggle = document.getElementById('theme-toggle');
+      var darkSchemeQuery = window.matchMedia('(prefers-color-scheme: dark)');
+
+      /**
+       * Safely read the persisted theme override ('light' | 'dark' | null).
+       * Guards against environments where localStorage throws (e.g. privacy modes).
+       */
+      function getStoredTheme() {
+        try {
+          var value = localStorage.getItem(STORAGE_KEY);
+          return value === 'light' || value === 'dark' ? value : null;
+        } catch (err) {
+          return null;
+        }
+      }
+
+      /**
+       * Persist an explicit override, or clear the key when reverting to system default.
+       */
+      function saveTheme(value) {
+        try {
+          if (value === 'light' || value === 'dark') {
+            localStorage.setItem(STORAGE_KEY, value);
+          } else {
+            localStorage.removeItem(STORAGE_KEY);
+          }
+        } catch (err) {
+          // Theme still updates in-memory for the current session even if storage is unavailable
+        }
+      }
+
+      /**
+       * Determine the theme currently rendered on screen ('light' | 'dark').
+       */
+      function getEffectiveTheme() {
+        var stored = getStoredTheme();
+        if (stored) return stored;
+        return darkSchemeQuery.matches ? 'dark' : 'light';
+      }
+
+      /**
+       * Synchronize <meta name="color-scheme">, data-theme fallback attribute,
+       * and the toggle button's accessible pressed state with the active theme.
+       */
+      function applyTheme(storedOverride) {
+        var effective = storedOverride || (darkSchemeQuery.matches ? 'dark' : 'light');
+
+        if (themeMeta) {
+          themeMeta.setAttribute('content', storedOverride || 'light dark');
+        }
+
+        if (storedOverride) {
+          document.documentElement.setAttribute('data-theme', storedOverride);
+        } else {
+          document.documentElement.removeAttribute('data-theme');
+        }
+
+        if (themeToggle) {
+          var isDark = effective === 'dark';
+          themeToggle.setAttribute('aria-pressed', String(isDark));
+          themeToggle.setAttribute(
+            'title',
+            isDark ? 'Switch to light theme' : 'Switch to dark theme'
+          );
+        }
+      }
+
+      /**
+       * Toggle between light and dark schemes.
+       * If the target matches the OS preference, remove the stored override so the
+       * page resumes following automatic system changes.
+       */
+      function handleThemeToggle() {
+        var current = getEffectiveTheme();
+        var target = current === 'dark' ? 'light' : 'dark';
+        var systemTheme = darkSchemeQuery.matches ? 'dark' : 'light';
+        var nextStored = target === systemTheme ? null : target;
+
+        saveTheme(nextStored);
+        applyTheme(nextStored);
+      }
+
+      // Initialize toggle state immediately on script load
+      applyTheme(getStoredTheme());
+
+      if (themeToggle) {
+        themeToggle.addEventListener('click', handleThemeToggle);
+      }
+
+      // Keep button state synced if the user's OS color scheme changes while following system
+      if (typeof darkSchemeQuery.addEventListener === 'function') {
+        darkSchemeQuery.addEventListener('change', function () {
+          applyTheme(getStoredTheme());
+        });
+      }
+
+      // Keep multiple open tabs synchronized when localStorage changes
+      window.addEventListener('storage', function (event) {
+        if (event.key === STORAGE_KEY || event.key === null) {
+          applyTheme(getStoredTheme());
+        }
+      });
+
+      /* ====================================================================
+         2. Copy Email to Clipboard (Async Clipboard API + legacy fallback)
+         ==================================================================== */
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = copyBtn ? copyBtn.querySelector('.copy-label') : null;
+      var feedbackEl = document.getElementById('copy-feedback');
+      var resetTimerId = null;
+      var lastAnnouncement = '';
+
+      /**
+       * Synchronous fallback using a temporary read-only <textarea> for contexts
+       * where navigator.clipboard is unavailable (such as direct file:// viewing).
+       */
+      function legacyCopyText(text) {
+        var previousFocus = document.activeElement;
+        var field = document.createElement('textarea');
+        field.value = text;
+        field.setAttribute('readonly', '');
+        field.setAttribute('aria-hidden', 'true');
+        field.style.position = 'fixed';
+        field.style.insetBlockStart = '0';
+        field.style.insetInlineStart = '0';
+        field.style.opacity = '0';
+        document.body.appendChild(field);
+        field.select();
+        field.setSelectionRange(0, text.length);
+
+        var copied = false;
+        try {
+          copied = document.execCommand('copy');
+        } catch (err) {
+          copied = false;
+        } finally {
+          field.remove();
+          if (previousFocus && typeof previousFocus.focus === 'function') {
+            previousFocus.focus({ preventScroll: true });
+          }
+        }
+        return copied;
+      }
+
+      /**
+       * Show visual and screen-reader feedback for copy success or failure.
+       * Appends a non-breaking space when repeating identical text so VoiceOver
+       * announces consecutive clicks reliably.
+       */
+      function showCopyFeedback(ok) {
+        if (!copyBtn || !copyLabel || !feedbackEl) return;
+
+        window.clearTimeout(resetTimerId);
+        copyBtn.removeAttribute('data-copied');
+        copyBtn.removeAttribute('data-failed');
+        feedbackEl.classList.remove('is-visible', 'is-error');
+
+        var message = ok
+          ? 'Email copied successfully!'
+          : 'Could not copy automatically. Please select and copy the email.';
+
+        if (message === lastAnnouncement) {
+          message += '\u00A0';
+        }
+        lastAnnouncement = message;
+
+        feedbackEl.textContent = '';
+
+        if (ok) {
+          copyBtn.setAttribute('data-copied', '');
+          copyLabel.textContent = 'Copied!';
+        } else {
+          copyBtn.setAttribute('data-failed', '');
+          copyLabel.textContent = 'Copy Failed';
+          feedbackEl.classList.add('is-error');
+        }
+
+        // Write status text on next animation frame so live regions re-announce cleanly
+        window.requestAnimationFrame(function () {
+          feedbackEl.textContent = message;
+          feedbackEl.classList.add('is-visible');
+        });
+
+        resetTimerId = window.setTimeout(function () {
+          copyBtn.removeAttribute('data-copied');
+          copyBtn.removeAttribute('data-failed');
+          copyLabel.textContent = 'Copy Email';
+          feedbackEl.classList.remove('is-visible', 'is-error');
+          feedbackEl.textContent = '';
+        }, 2400);
+      }
+
+      /**
+       * Copy the target element's email text using the Async Clipboard API
+       * when available in a secure context, with graceful fallback handling.
+       */
+      async function copyEmailFromTarget(target) {
+        if (!target) return;
+        var text = (target.textContent || '').trim();
+        if (!text) return;
+
+        var copied = false;
+
+        if (navigator.clipboard && window.isSecureContext) {
+          try {
+            await navigator.clipboard.writeText(text);
+            copied = true;
+          } catch (err) {
+            copied = legacyCopyText(text);
+          }
+        } else {
+          copied = legacyCopyText(text);
+        }
+
+        showCopyFeedback(copied);
+      }
+
+      // Use native Invoker Commands when supported; otherwise attach a single click listener
+      if ('CommandEvent' in window) {
+        document.addEventListener(
+          'command',
+          function (event) {
+            if (event.command === '--copy') {
+              copyEmailFromTarget(event.target);
+            }
+          },
+          true
+        );
+      } else {
+        document.addEventListener('click', function (event) {
+          if (event.defaultPrevented) return;
+          var btn = event.target.closest('button[command="--copy"]');
+          if (!btn) return;
+          var targetId = btn.getAttribute('commandfor');
+          var target = targetId ? document.getElementById(targetId) : null;
+          copyEmailFromTarget(target);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
